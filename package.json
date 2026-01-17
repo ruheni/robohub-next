@@ -18,7 +18,7 @@
     "@trpc/client": "^10.25.0",
     "@trpc/next": "^10.25.0",
     "@trpc/server": "^10.25.0",
-    "argon2": "^0.30.3",
+    "argon2": "^0.44.0",
     "autoprefixer": "10.4.14",
     "clsx": "^1.2.1",
     "formik": "^2.2.9",
